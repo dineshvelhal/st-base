@@ -1,0 +1,6 @@
+[
+  {"id": "a1b2c3d4", "title": "Set up project repository", "status": "Done", "due": "2026-12-01", "description": "Clone streamlit-base and rename the app."},
+  {"id": "e5f6a7b8", "title": "Design data model", "status": "In progress", "due": "2026-12-15", "description": "Decide which records the app stores."},
+  {"id": "c9d0e1f2", "title": "Connect LLM to chat page", "status": "Open", "due": "2026-12-20", "description": "Replace generate_reply() with a real model call."},
+  {"id": "a3b4c5d6", "title": "Brand the theme", "status": "Open", "due": "2026-12-22", "description": "Update primaryColor, fonts and logo."}
+]

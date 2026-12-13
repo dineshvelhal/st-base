@@ -1,0 +1,68 @@
+# {{APP_NAME}}
+
+{{APP_DESCRIPTION}}
+
+Built with Streamlit 1.68 and started from the streamlit-base starter. It includes:
+- local login with Admin, Standard and Guest roles
+- role-based navigation
+- a neutral light and dark theme
+- shared helpers in `lib/`
+
+## Run it
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements-dev.txt
+streamlit run app.py          # or .\run.ps1 (port 8000)
+```
+
+The first time the app runs, the login page asks you to create the admin account. Users are stored in `.streamlit/secrets.toml`, which git ignores. See `.streamlit/secrets.toml.example` for the format.
+
+Run the tests with `python -m pytest tests`.
+
+## Layout
+
+```
+app.py                  entry point: logging, page config, logo, sidebar, role-based navigation
+app_pages/menu.py       page registry and the menu for each role
+app_pages/home/         home page and login page
+app_pages/settings/     User Management (admin only)
+lib/settings.py         app name, version, logo paths, workspace and user-store locations
+lib/st_lib.py           page setup, sidebar, show_info/warning/error/success, page_header, confirm_dialog
+lib/user_lib.py         user store (salted PBKDF2 hashes) and current-user session helpers
+lib/json_store.py       small JSON-file record store
+lib/icons.py            Material icon constants
+static/home.html        home page content
+images/                 logo.svg and logo_icon.svg, shown with st.logo
+workspace/              application data files
+.streamlit/config.toml  theme, fonts and client settings
+tests/                  AppTest smoke tests
+.claude/                Claude Code skills (/add-page, /remove-page) and the streamlit-page-developer agent
+```
+
+## Make it yours
+
+1. Replace `images/logo.svg` and `images/logo_icon.svg`. The icon is also the browser tab icon.
+2. In `.streamlit/config.toml`, set `primaryColor` and the other colours under `[theme.light]` and `[theme.dark]`.
+3. Replace `static/home.html` with your own home page content.
+
+## Add a page
+
+With Claude Code, run `/add-page <title>`. To do it by hand:
+
+1. Create `app_pages/<section>/<name>_page.py`:
+   ```python
+   import logging
+   import streamlit as st
+   from lib import icons
+   from lib.st_lib import page_header
+
+   LOG = logging.getLogger("<name>_page")
+   page_header("My Page", icons.HOME_ICON, "Optional caption")
+   ...
+   ```
+2. In `app_pages/menu.py`, define it with `st.Page(...)` and add it to the menu of each role that should see it.
+3. Add its path to `PAGES` or `ADMIN_PAGES` in `tests/test_smoke.py`.
+
+To remove a page, run `/remove-page <title>`.

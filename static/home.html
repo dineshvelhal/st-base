@@ -1,0 +1,36 @@
+<style>
+  .hb-hero {
+    border: 1px solid rgba(128, 138, 160, 0.25);
+    border-radius: 14px;
+    padding: 28px 32px;
+    background: linear-gradient(120deg, rgba(47, 107, 255, 0.16), rgba(168, 85, 247, 0.12) 60%, rgba(236, 72, 153, 0.10));
+  }
+  .hb-hero h2 { margin: 0 0 6px 0; font-weight: 600; }
+  .hb-hero p { margin: 0; opacity: 0.8; max-width: 760px; }
+  .hb-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin-top: 18px;
+  }
+  .hb-card {
+    border: 1px solid rgba(128, 138, 160, 0.25);
+    border-radius: 12px;
+    padding: 16px 18px;
+  }
+  .hb-card b { display: block; margin-bottom: 4px; }
+  .hb-card span { opacity: 0.75; font-size: 0.9em; }
+</style>
+
+<div class="hb-hero">
+  <h2>A baseline for new Streamlit apps</h2>
+  <p>Project structure, role-based navigation, a light and dark theme, shared helpers and working samples.
+     Replace this page with your own content (edit <code>static/home.html</code>).</p>
+</div>
+
+<div class="hb-features">
+  <div class="hb-card"><b>Structure</b><span><code>app.py</code> → <code>app_pages/menu.py</code> → one file per page; helpers in <code>lib/</code>.</span></div>
+  <div class="hb-card"><b>Users &amp; roles</b><span>Local login with Admin, Standard and Guest roles; admins manage users.</span></div>
+  <div class="hb-card"><b>Theme</b><span>Neutral palette, light and dark modes, Google Fonts loaded from <code>config.toml</code>.</span></div>
+  <div class="hb-card"><b>Samples</b><span>Widgets, layout, data, charts, forms with CRUD, and a chat stub.</span></div>
+</div>

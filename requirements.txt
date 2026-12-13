@@ -1,0 +1,2 @@
+streamlit == 1.68.0
+tomli-w == 1.2.0

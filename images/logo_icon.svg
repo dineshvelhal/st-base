@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="st-base">
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#2F6BFF"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B8CFF"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="bot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <polygon points="24,23 43,32.5 24,42 5,32.5" fill="url(#bot)" stroke="url(#bot)" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="24,15.5 43,25.0 24,34.5 5,25.0" fill="url(#mid)" stroke="url(#mid)" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="24,6 43,15.5 24,25 5,15.5" fill="url(#top)" stroke="url(#top)" stroke-width="2.5" stroke-linejoin="round"/>
+    <polyline points="7.5,15.5 24,7.5 40.5,15.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

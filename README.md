@@ -48,6 +48,8 @@ CLAUDE.md, .claude/     Claude Code project guide, skills and agent
 
 ## Working with Claude Code
 
+If you use Claude Code, it can help you manage pages, create new projects, and automate repetitive tasks within this Streamlit app.
+
 `CLAUDE.md` describes the project for Claude Code. The `.claude/` folder adds these skills and an agent:
 
 | Command / agent | What it does |
@@ -56,6 +58,8 @@ CLAUDE.md, .claude/     Claude Code project guide, skills and agent
 | `/remove-page <page>` | Deletes the page and every reference to it (menu, tests, `st.page_link`s, docs, README). Asks before it deletes helpers or data that only that page used. |
 | `/new-project <target-dir> [name]` | Creates a minimal new project, without the samples and docs, by running `.claude/skills/new-project/scripts/new_project.py`. You can also run the script yourself: `python .claude/skills/new-project/scripts/new_project.py ../my-app --name "My App"`. |
 | `streamlit-page-developer` agent | Builds a page's content end to end, for example "add a sales report page with filters and a chart". |
+
+> **Note for GitHub Copilot users:** You can use these agents and skills by moving them under the `.github` folder.
 
 ## Start a new project from this baseline
 

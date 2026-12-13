@@ -18,7 +18,7 @@ st.html(Path("static/home.html"))
 
 st.space("small")
 st.markdown("##### Explore the samples")
-with st.grid(columns="auto", min_column_width=220, gap="medium"):
+with st.grid(columns="auto", min_column_width=220, gap="medium", border=True):
     st.page_link("app_pages/samples/widgets_page.py", label="Widgets", icon=WIDGETS_ICON)
     st.page_link("app_pages/samples/layout_page.py", label="Layout", icon=LAYOUT_ICON)
     st.page_link("app_pages/samples/data_page.py", label="Data", icon=TABLE_ICON)
@@ -29,7 +29,7 @@ with st.grid(columns="auto", min_column_width=220, gap="medium"):
 
 st.space("small")
 st.markdown("##### Read the docs")
-with st.grid(columns="auto", min_column_width=220, gap="medium"):
+with st.grid(columns="auto", min_column_width=220, gap="medium", border=True):
     st.page_link("app_pages/docs/overview_page.py", label="Overview", icon=OVERVIEW_ICON)
     st.page_link("app_pages/docs/navigation_page.py", label="Navigation & pages", icon=NAVIGATION_ICON)
     st.page_link("app_pages/docs/theming_page.py", label="Theme & branding", icon=THEME_ICON)

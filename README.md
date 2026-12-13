@@ -71,6 +71,8 @@ The quickest way is `/new-project` (see above). To do it by hand:
 
 ## Add a page
 
+Use the Claude Code command `/add-page` to automatically create and register a new page. Use the steps below if you want to do it manually.
+
 1. Create `app_pages/<section>/<name>_page.py`:
    ```python
    import logging
@@ -93,14 +95,3 @@ font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;600&displa
 ```
 
 The trailing `sans-serif` or `monospace` is the fallback when Google Fonts can't be reached.
-
-## Notes on Streamlit 1.68
-
-- Use `st.logo` for the logo, not CSS injection.
-- `st.html` loads a local file only when given a `pathlib.Path`. A plain string is rendered as HTML.
-- To lay out repeated cards and metrics, use `st.grid`, with `grid.cell(column_span=...)` for cells that span columns.
-- Widgets accept `bind="query-params"` to sync their value to the URL, and `persist_state="session"` to keep their value across page switches.
-- `st.echarts_chart` is the recommended chart command and follows the app theme.
-- `st.mermaid_chart`, `st.pagination`, `st.skeleton` and `st.menu_button` are also available.
-- `[theme.light]` and `[theme.dark]` in `config.toml` let the app follow the user's light or dark mode.
-- To switch theme, users open the ⋮ menu (top right), choose **Settings**, then pick Light, Dark or System. Because `toolbarMode` is `"minimal"`, the menu only appears when `st.set_page_config` sets `menu_items`, so keep the "About" item in `configure_page()`. Streamlit has no Python API for setting the theme. A custom switcher would have to reload the browser, which ends the session and logs the user out.

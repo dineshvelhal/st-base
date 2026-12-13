@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="AI assistant">
+  <defs>
+    <linearGradient id="ai-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="0.55" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+    <clipPath id="ai-clip">
+      <rect width="64" height="64" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ai-clip)">
+    <rect width="64" height="64" fill="url(#ai-bg)"/>
+    <!-- soft highlight in the top-left -->
+    <circle cx="12" cy="8" r="26" fill="#FFFFFF" fill-opacity="0.14"/>
+    <!-- large four-point sparkle -->
+    <path d="M28 13 C29.6 24 32 26.4 43 28 C32 29.6 29.6 32 28 43 C26.4 32 24 29.6 13 28 C24 26.4 26.4 24 28 13 Z" fill="#FFFFFF"/>
+    <!-- small sparkle -->
+    <path d="M45 37 C45.8 42.2 46.8 43.2 52 44 C46.8 44.8 45.8 45.8 45 51 C44.2 45.8 43.2 44.8 38 44 C43.2 43.2 44.2 42.2 45 37 Z" fill="#FFFFFF" fill-opacity="0.85"/>
+    <!-- dot -->
+    <circle cx="46" cy="18" r="2.6" fill="#FFFFFF" fill-opacity="0.7"/>
+  </g>
+</svg>

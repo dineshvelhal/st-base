@@ -34,6 +34,7 @@ SKIP_PATHS = {
     "tests/test_new_project.py",
     "app_pages/samples",
     "app_pages/docs",
+    "images/avatars",  # used only by the samples' chat page
     "lib/demo_lib.py",
     "lib/docs_lib.py",
     "lib/sample_data.py",

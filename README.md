@@ -8,6 +8,8 @@ A starter project for new Streamlit apps, built for Streamlit 1.68. It includes:
 - shared helpers
 - sample pages that show the main Streamlit features
 
+![Sample page of the app](images/sample_page.png)
+
 ## Run it
 
 ```powershell

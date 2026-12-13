@@ -8,7 +8,17 @@ A starter project for new Streamlit apps, built for Streamlit 1.68. It includes:
 - shared helpers
 - sample pages that show the main Streamlit features
 
-![Sample page of the app](images/sample_page.png)
+**Overview**
+
+![Overview of the app](images/01.gif)
+
+**Charts**
+
+![Charts in the app](images/02.gif)
+
+**Diagrams**
+
+![Diagrams in the app](images/03.gif)
 
 ## Run it
 

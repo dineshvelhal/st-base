@@ -52,6 +52,36 @@ def configure_sidebar() -> None:
         st.caption(f"Version {settings.APP_VERSION}")
 
 
+def page_footer() -> None:
+    """Author credit pinned to the bottom of the window with st.bottom (called from app.py after the page runs).
+
+    The name links to ``settings.APP_AUTHOR_URL`` when it is set. Nothing is shown without an author.
+    st.bottom is shared with st.chat_input, so on a chat page the credit sits beside the message box.
+    """
+    if not settings.APP_AUTHOR:
+        return
+    author = settings.APP_AUTHOR
+    if settings.APP_AUTHOR_URL:
+        author = f"[{author}]({settings.APP_AUTHOR_URL})"
+    # Streamlit paints the theme's page colour on the first child of .stBottom. Layering a translucent
+    # tint over it (instead of replacing it) gives a distinct band in both light and dark mode, and it
+    # stays right when the user switches theme (st.context.theme can lag behind a theme switch).
+    st.html("""<style>
+      .stBottom > div {
+        background-image: linear-gradient(rgba(128, 138, 160, 0.12), rgba(128, 138, 160, 0.12));
+        border-top: 1px solid rgba(128, 138, 160, 0.25);
+      }
+      /* Streamlit pads the bottom area 1rem above and 2rem below; halve its height for a one-line footer. */
+      [data-testid="stBottomBlockContainer"] {
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
+      }
+    </style>""")
+    with st.bottom:
+        with st.container(horizontal=True, horizontal_alignment="center"):
+            st.caption(f"Developed by {author}")
+
+
 def track_page_switch(page_title: str) -> None:
     """Log when the user moves to another page (replaces affirm's per-page set_current_page)."""
     previous = st.session_state.get("current_page")

@@ -155,6 +155,7 @@ def main() -> None:
     author = args.author or git_user_name()
     if author:
         text = set_setting(text, "APP_AUTHOR", author.strip())
+    text = set_setting(text, "APP_AUTHOR_URL", "")  # never carry the starter author's profile link over
     settings_file.write_text(text, encoding="utf-8", newline="\n")
 
     # 4. git

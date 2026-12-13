@@ -6,6 +6,7 @@ APP_NAME = "Streamlit Base"
 APP_VERSION = "0.1.0"
 APP_DESCRIPTION = "A baseline for new Streamlit apps."  # shown under About in the top-right menu
 APP_AUTHOR = "Dinesh Velhal"  # shown under About in the top-right menu
+APP_AUTHOR_URL = "https://www.linkedin.com/in/dineshvelhal/"  # e.g. a LinkedIn profile; links the author name in the footer. Empty = no link
 
 # Logo shown with st.logo: full logo in the open sidebar, icon when the sidebar is collapsed.
 LOGO_IMAGE = "images/logo.svg"

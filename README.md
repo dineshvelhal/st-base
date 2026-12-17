@@ -1,5 +1,13 @@
 # streamlit-base
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Streamlit 1.68](https://img.shields.io/badge/streamlit-1.68-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Tests: pytest](https://img.shields.io/badge/tests-pytest-0A9EDC?logo=pytest&logoColor=white)](tests/test_smoke.py)
+[![GitHub last commit](https://img.shields.io/github/last-commit/dineshvelhal/st-lib)](https://github.com/dineshvelhal/st-lib/commits/main)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dinesh%20Velhal-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dineshvelhal/)
+
 A starter project for new Streamlit apps, built for Streamlit 1.68. It includes:
 - a project structure
 - local login with Admin, Standard and Guest roles
@@ -111,3 +119,7 @@ font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;600&displa
 ```
 
 The trailing `sans-serif` or `monospace` is the fallback when Google Fonts can't be reached.
+
+## License
+
+Released under the [MIT License](LICENSE).
